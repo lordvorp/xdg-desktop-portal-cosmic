@@ -32,11 +32,11 @@ pipewire-sys = "0.10"
 spa_sys = { package = "libspa-sys", version = "0.10" }
 png = "0.18"
 reis = { version = "0.7", features = ["tokio"] }
-rustix = { version = "1.1", features = ["fs", "time"] }
+rustix = { version = "1.1", features = ["event", "fs", "pipe", "time"] }
 # spa_sys = { package = "libspa-sys", git = "https://github.com/pop-os/pipewire-rs" }
 zbus = { version = "6.5.0", default-features = false, features = ["tokio"] }
 gbm = "0.18.0"
-wayland-protocols = "0.32.13"
+wayland-protocols = { version = "0.32.13", features = ["client", "staging"] }
 dirs = "7.0.0"
 jiff = "1.0.3"
 url = "2.5"
@@ -51,7 +51,7 @@ rust-embed = "8.14.0"
 cosmic-config.workspace = true
 serde.workspace = true
 tempfile = "3.27.0"
-tokio = { version = "1.54.1", features = ["macros", "net", "rt", "sync"] }
+tokio = { version = "1.54.1", features = ["macros", "net", "rt", "sync", "time"] }
 wayland-client = { version = "0.31.15" }
 tracing = "0.1.44"
 tracing-journald = { version = "0.3.2", optional = true }
