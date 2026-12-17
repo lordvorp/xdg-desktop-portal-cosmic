@@ -129,7 +129,7 @@ impl Access {
 /// the same COSMIC UI so that permission prompts have one consistent owner.
 pub(crate) async fn show_confirmation(
     tx: &Sender<subscription::Event>,
-    handle: zvariant::ObjectPath<'static>,
+    handle: zbus::zvariant::ObjectPath<'static>,
     app_id: &str,
     parent_window: &str,
     labels: ConfirmationLabels,
