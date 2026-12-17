@@ -363,6 +363,7 @@ pub fn update_msg(
                     _ = tx
                         .send(PortalResponse::CancelledWith(AccessDialogResult {
                             choices,
+                            always_allow: false,
                         }))
                         .await;
                 })
